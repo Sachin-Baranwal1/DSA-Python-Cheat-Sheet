@@ -204,7 +204,7 @@ print(list(student.keys()))
 ['name', 'age', 'course']
 
 ```
-## 12. Iterate Through Dictionary (Keys and Values)
+## 📌12. Iterate Through Dictionary (Keys and Values)
 
 ```python
 student = {
@@ -225,6 +225,31 @@ age 20
 course B.Tech
 
 ```
+
+## 📌 Map with Vector (Bucket Example in C++)
+
+```cpp
+    map<int, vector<int>> bucket;
+    bucket[1].push_back(10);
+    bucket[1].push_back(20);
+    bucket[2].push_back(30);
+
+    for(auto &p : bucket) {
+        cout << "Bucket " << p.first << ": ";
+        for(int x : p.second)
+            cout << x << " ";
+        cout << endl;
+    }
+}
+```
+
+👉 **Output**
+
+```
+Bucket 1: 10 20
+Bucket 2: 30
+```
+
 ---
 
 ## 🎯 Summary
