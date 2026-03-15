@@ -187,7 +187,44 @@ dict_keys(['a', 'b'])
 dict_values([1, 2])
 dict_items([('a', 1), ('b', 2)])
 ```
+## 📌11. Dictionary Keys
 
+```python
+student = {
+    "name": "Rahul",
+    "age": 20,
+    "course": "B.Tech"
+}
+
+print(list(student.keys()))
+```
+👉 Output:
+
+```
+['name', 'age', 'course']
+
+```
+## 12. Iterate Through Dictionary (Keys and Values)
+
+```python
+student = {
+    "name": "Rahul",
+    "age": 20,
+    "course": "B.Tech"
+}
+
+for key, value in student.items():
+    print(key, value)
+
+```
+👉 Output:
+
+```
+name Rahul
+age 20
+course B.Tech
+
+```
 ---
 
 ## 🎯 Summary
